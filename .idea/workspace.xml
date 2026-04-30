@@ -6,7 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="4a9a5430-e83d-4879-8d5e-c9086862fc55" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/algorithms/greedy/MoneyHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/algorithms/greedy/MoneyHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/algorithms/circularlinkedlist/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/algorithms/circularlinkedlist/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/algorithms/maze/MazeExercise.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/algorithms/maze/MazeExercise.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +24,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -58,6 +64,7 @@
     &quot;Application.algorithms.circularlinkedlist.Main.executor&quot;: &quot;Run&quot;,
     &quot;Application.algorithms.circularlinkedlistsolution.Main.executor&quot;: &quot;Run&quot;,
     &quot;Application.algorithms.floydexample.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.algorithms.reversedlinkedlist.Main.executor&quot;: &quot;Run&quot;,
     &quot;Application.algorithms.reversedlinkedlistsolution.Main.executor&quot;: &quot;Run&quot;,
     &quot;Application.algorithms.treesearchsolution.SearchStrategies.executor&quot;: &quot;Run&quot;,
     &quot;Application.algorithms.undirectedgraphs.CycleDetector.executor&quot;: &quot;Run&quot;,
@@ -75,7 +82,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;ReversedList&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/kong/OneDrive - Erhvervsakademi København/Dokumenter/Valgfag/Materialer/F26/AvanceretProgrammeringF26&quot;,
@@ -118,7 +125,7 @@
       <recent name="concurrency.executorexercise" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MoneyHandler">
+  <component name="RunManager">
     <configuration name="BigOExamples" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="searchandsort.BigOExamples" />
       <module name="AvanceretProgrammering" />
@@ -193,9 +200,9 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Main" />
         <item itemvalue="Application.MoneyHandler" />
         <item itemvalue="Application.algorithms.floydexample.Main" />
-        <item itemvalue="Application.Main" />
         <item itemvalue="Application.TreeSetMutationDemo" />
         <item itemvalue="Application.BigOExamples" />
       </list>
@@ -204,8 +211,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.23892.409" />
-        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-IU-252.23892.409" />
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
       </set>
     </attachedChunks>
   </component>
@@ -277,6 +284,8 @@
       <workItem from="1776758406865" duration="6235000" />
       <workItem from="1776863439607" duration="3786000" />
       <workItem from="1776931877583" duration="2291000" />
+      <workItem from="1776941759238" duration="9246000" />
+      <workItem from="1777286962662" duration="7575000" />
     </task>
     <servers />
   </component>
